@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+#temporary vscode files
+tempCodeRunnerFile.cpp
